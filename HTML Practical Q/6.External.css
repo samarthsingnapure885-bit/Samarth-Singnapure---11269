@@ -1,0 +1,11 @@
+/* External CSS */
+h2 {
+  color: blue;
+  text-align: center;
+}
+
+.external {
+  background-color: lightyellow;
+  padding: 10px;
+  border: 2px solid orange;
+}

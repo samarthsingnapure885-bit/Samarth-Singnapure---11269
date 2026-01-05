@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Table Based Layout</title>
+    <style>
+        table {
+            width: 70%;
+            border-collapse: collapse;
+            margin: auto;
+        }
+        caption {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: #ddd;
+        }
+    </style>
+</head>
+<body>
+
+    <table>
+        <caption>Student Information Table</caption>
+
+        <tr>
+            <th rowspan="2">Roll No</th>
+            <th rowspan="2">Name</th>
+            <th colspan="3">Marks</th>
+        </tr>
+
+        <tr>
+            <th>Math</th>
+            <th>Science</th>
+            <th>English</th>
+        </tr>
+
+        <tr>
+            <td>101</td>
+            <td align="left">Alice</td>
+            <td>85</td>
+            <td>88</td>
+            <td>90</td>
+        </tr>
+
+        <tr>
+            <td>102</td>
+            <td align="left">Bob</td>
+            <td>78</td>
+            <td>82</td>
+            <td>80</td>
+        </tr>
+
+        <tr>
+            <td colspan="2"><b>Total Students</b></td>
+            <td colspan="3">2</td>
+        </tr>
+
+    </table>
+
+</body>
+</html>

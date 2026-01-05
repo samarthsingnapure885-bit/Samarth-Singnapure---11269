@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Combined CSS Example</title>
+
+  <!-- Internal CSS -->
+  <style>
+    h1 {
+      color: green;
+      text-align: center;
+    }
+
+    .internal {
+      color: purple;
+      font-size: 18px;
+    }
+  </style>
+
+  <!-- Link External CSS -->
+  <link rel="stylesheet" href="6.External.css">
+</head>
+<body>
+
+  <!-- Internal CSS applied -->
+  <h1>Internal CSS Heading</h1>
+
+  <!-- External CSS applied -->
+  <h2>External CSS Heading</h2>
+
+  <!-- Internal CSS applied -->
+  <p class="internal">This paragraph uses Internal CSS.</p>
+
+  <!-- External CSS applied -->
+  <p class="external">This paragraph uses External CSS.</p>
+
+  <!-- Inline CSS applied -->
+  <p style="color: red; font-weight: bold;">
+    This paragraph uses Inline CSS.
+  </p>
+
+</body>
+</html>

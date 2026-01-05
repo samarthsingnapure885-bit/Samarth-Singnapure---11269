@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2>Functions & Scope</h2>
+  <button onclick="show()">Click</button>
+
+  <script>
+    function show() {
+      var a = 10;     // function scope
+      let b = 20;     // block scope
+      const c = 30;   // constant
+
+      alert("var a = " + a);
+      alert("let b = " + b);
+      alert("const c = " + c);
+    }
+  </script>
+</body>
+</html>

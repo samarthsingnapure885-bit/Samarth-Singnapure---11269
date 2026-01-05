@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    .hidden { display: none; }
+    .highlight { color: red; font-weight: bold; }
+  </style>
+</head>
+<body>
+
+<p id="para">This is a paragraph</p>
+<button onclick="toggle()">Toggle</button>
+
+<script>
+  function toggle() {
+    let p = document.getElementById("para");
+    p.classList.toggle("hidden");
+    p.classList.toggle("highlight");
+  }
+</script>
+
+</body>
+</html>

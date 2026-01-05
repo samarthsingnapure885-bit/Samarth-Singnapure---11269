@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2>Conditions & Loops</h2>
+  <button onclick="demo()">Run</button>
+
+  <script>
+    function demo() {
+      let num = 5;
+
+      // if-else
+      if (num % 2 === 0) {
+        alert("Even number");
+      } else {
+        alert("Odd number");
+      }
+
+      // for loop
+      for (let i = 1; i <= 3; i++) {
+        console.log("For loop:", i);
+      }
+
+      // while loop
+      let j = 1;
+      while (j <= 3) {
+        console.log("While loop:", j);
+        j++;
+      }
+
+      // do-while loop
+      let k = 1;
+      do {
+        console.log("Do-While loop:", k);
+        k++;
+      } while (k <= 3);
+    }
+  </script>
+</body>
+</html>

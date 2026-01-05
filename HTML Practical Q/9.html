@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Web Page</title>
+
+    <style>
+        /* ---------- Mobile First Styles ---------- */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #2c7be5;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #1a5bb8;
+            padding: 0.5rem;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 1rem;
+        }
+
+        main {
+            padding: 1rem;
+        }
+
+        .card {
+            background-color: #f4f4f4;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            border-radius: 0.5rem;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            font-size: 0.9rem;
+        }
+
+        /* ---------- Tablet Styles ---------- */
+        @media (min-width: 600px) {
+            nav ul {
+                flex-direction: row;
+                justify-content: center;
+            }
+
+            main {
+                display: flex;
+                gap: 2%;
+            }
+
+            .card {
+                width: 48%;
+            }
+        }
+
+        /* ---------- Desktop Styles ---------- */
+        @media (min-width: 900px) {
+            body {
+                font-size: 1.1rem;
+            }
+
+            main {
+                max-width: 70vw;
+                margin: auto;
+            }
+
+            .card {
+                width: 30%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Responsive Web Page</h1>
+        <p>Mobile-First Design</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="card">
+            <h2>Card One</h2>
+            <p>This layout adapts to different screen sizes using flexible units.</p>
+        </div>
+
+        <div class="card">
+            <h2>Card Two</h2>
+            <p>Media queries adjust the layout for tablets and desktops.</p>
+        </div>
+
+        <div class="card">
+            <h2>Card Three</h2>
+            <p>Mobile-first design starts small and scales up.</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Responsive Design</p>
+    </footer>
+
+</body>
+</html>

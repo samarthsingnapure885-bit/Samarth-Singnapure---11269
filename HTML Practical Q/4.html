@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Form Example</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+        .form-box {
+            width: 400px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        h2 {
+            text-align: center;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+        .buttons {
+            margin-top: 15px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-box">
+        <h2>Student Registration Form</h2>
+
+        <form>
+
+            <!-- Text Input -->
+            <label>
+                Name:
+                <input type="text" name="name" placeholder="Enter your name">
+            </label>
+
+            <label>
+                Email:
+                <input type="email" name="email" placeholder="Enter your email">
+            </label>
+
+            <!-- Radio Buttons -->
+            <label>Gender:</label>
+            <input type="radio" name="gender" value="male"> Male
+            <input type="radio" name="gender" value="female"> Female
+
+            <!-- Checkboxes -->
+            <label>Hobbies:</label>
+            <input type="checkbox" name="hobby" value="reading"> Reading
+            <input type="checkbox" name="hobby" value="sports"> Sports
+            <input type="checkbox" name="hobby" value="music"> Music
+
+            <!-- Select Menu -->
+            <label>
+                Course:
+                <select name="course">
+                    <option>Select Course</option>
+                    <option>Computer Science</option>
+                    <option>Mathematics</option>
+                    <option>Physics</option>
+                </select>
+            </label>
+
+            <!-- Buttons -->
+            <div class="buttons">
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+            </div>
+
+        </form>
+    </div>
+
+</body>
+</html>

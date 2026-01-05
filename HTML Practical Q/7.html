@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced CSS Styling</title>
+
+    <style>
+        /* Page styling */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        /* Main container (Box Model example) */
+        .container {
+            width: 80%;
+            margin: 40px auto;              /* Margin */
+            padding: 20px;                  /* Padding */
+            background-color: white;
+            border: 3px solid #333;         /* Border */
+            box-sizing: border-box;          /* Box Model control */
+        }
+
+        /* Header with background image */
+        .header {
+            height: 200px;
+            background-image: url("https://picsum.photos/800/300");
+            background-size: cover;
+            background-position: center;
+            border: 2px solid #444;
+            margin-bottom: 20px;
+        }
+
+        /* Content box */
+        .content {
+            padding: 15px;
+            margin-bottom: 20px;
+            border-left: 5px solid #4CAF50;
+            background-color: #e8f5e9;
+        }
+
+        /* Card section */
+        .card {
+            width: 250px;
+            padding: 15px;
+            margin: 10px;
+            border: 2px dashed #555;
+            background-color: #fff3e0;
+            display: inline-block;
+            box-sizing: border-box;
+        }
+
+        .card h3 {
+            margin-top: 0;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 10px;
+            border-top: 2px solid #333;
+            background-color: #ddd;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="header"></div>
+
+        <div class="content">
+            <h2>Advanced CSS Styling</h2>
+            <p>
+                This section demonstrates the CSS Box Model using margins,
+                padding, borders, and background colors.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Card 1</h3>
+            <p>This card uses padding, margin, and borders.</p>
+        </div>
+
+        <div class="card">
+            <h3>Card 2</h3>
+            <p>Box sizing is set to border-box.</p>
+        </div>
+
+        <div class="card">
+            <h3>Card 3</h3>
+            <p>Background color and dashed border applied.</p>
+        </div>
+
+        <div class="footer">
+            <p>© 2026 CSS Box Model Example</p>
+        </div>
+
+    </div>
+
+</body>
+</html>

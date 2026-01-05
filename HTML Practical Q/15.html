@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2 id="heading">Hello</h2>
+  <p class="text">Paragraph</p>
+
+  <button onclick="change()">Change Text</button>
+
+  <script>
+    function change() {
+      document.getElementById("heading").innerHTML = "Changed Heading";
+      document.querySelector(".text").innerHTML = "Changed Paragraph";
+    }
+  </script>
+</body>
+</html>

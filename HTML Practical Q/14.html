@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2>Form Validation</h2>
+
+  <form onsubmit="return validate()">
+    <input type="text" id="name" oninput="checkInput()" placeholder="Enter name">
+    <br><br>
+    <button type="submit">Submit</button>
+  </form>
+
+  <script>
+    function checkInput() {
+      if (document.getElementById("name").value === "") {
+        alert("Input is empty");
+      }
+    }
+
+    function validate() {
+      let name = document.getElementById("name").value;
+      if (name === "") {
+        alert("Name is required");
+        return false;
+      }
+      alert("Form submitted");
+      return true;
+    }
+  </script>
+</body>
+</html>
