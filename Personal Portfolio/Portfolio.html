@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #000000e2;
+        }
+
+        /* Navbar */
+        header {
+            background: #000000;
+            color: #b50000;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        nav ul li {
+            margin: 10px 0;
+        }
+
+        nav ul li a {
+            color: #880c0c;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Sections */
+        section {
+            padding: 40px 20px;
+        }
+
+        .home {
+            background: #445a86;
+            text-align: center;
+        }
+
+        .home h1 {
+            font-size: 2rem;
+        }
+
+        .home p {
+            margin-top: 10px;
+        }
+
+        .about, .skills, .projects, .contact {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        /* Skills */
+        .skills ul {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .skills li {
+            background: #0b7671;
+            padding: 15px;
+            text-align: center;
+            border-radius: 5px;
+        }
+
+        /* Projects */
+        .project-card {
+            background: #f9f9f9;
+            padding: 20px;
+            margin: 15px 0;
+            border-left: 5px solid #820909;
+        }
+
+        /* Contact */
+        .contact form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .contact input,
+        .contact textarea {
+            margin-bottom: 15px;
+            padding: 10px;
+            font-size: 1rem;
+        }
+
+        .contact button {
+            padding: 10px;
+            background: #222;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+        }
+
+        .contact button:hover {
+            background: #201897;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #1ba1004d;
+            color: #fff;
+        }
+
+        /* Responsive for larger screens */
+        @media (min-width: 768px) {
+            nav ul {
+                flex-direction: row;
+                justify-content: center;
+            }
+
+            nav ul li {
+                margin: 0 15px;
+            }
+
+            .home h1 {
+                font-size: 3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="home" class="home">
+    <h1>Hello, I'm Samarth Singnapure</h1>
+    <p>Aspiring Web Developer</p>
+</section>
+
+<section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+        I am a passionate web developer with an interest in creating responsive,
+        user-friendly websites using HTML, CSS, and JavaScript.
+    </p>
+</section>
+
+<section id="skills" class="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>C Programming</li>
+        <li>Responsive Design</li>
+    </ul>
+</section>
+
+<section id="projects" class="projects">
+    <h2>Projects</h2>
+
+    <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>Personal responsive portfolio using HTML and CSS.</p>
+    </div>
+
+    <div class="project-card">
+        <h3>Calculator App</h3>
+        <p>Basic arithmetic calculator using JavaScript.</p>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2026 Samarth. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
